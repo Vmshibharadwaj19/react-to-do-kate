@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Vmshibharadwaj19/react-to-do-kate/static/css/main.05d9239d.css",
+    "main.js": "/Vmshibharadwaj19/react-to-do-kate/static/js/main.ae84ec7f.js",
+    "static/media/todo-image.png": "/Vmshibharadwaj19/react-to-do-kate/static/media/todo-image.ffb878c8635bddbca0a3.png",
+    "index.html": "/Vmshibharadwaj19/react-to-do-kate/index.html",
+    "main.05d9239d.css.map": "/Vmshibharadwaj19/react-to-do-kate/static/css/main.05d9239d.css.map",
+    "main.ae84ec7f.js.map": "/Vmshibharadwaj19/react-to-do-kate/static/js/main.ae84ec7f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.05d9239d.css",
+    "static/js/main.ae84ec7f.js"
+  ]
+}
